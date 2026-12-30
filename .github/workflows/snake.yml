@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution art
 
 on:
   schedule:
@@ -12,9 +12,20 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  art:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # The building in the README. If GitHub's page can't be read this fails, and the last picture stays up.
+      - name: Draw the building
+        run: node scripts/building.mjs "${{ github.repository_owner }}" dist
+
+      # Not on the page any more. Kept until the building has run for a while.
       - name: Generate light and dark SVGs
         uses: Platane/snk/svg-only@v3
         with:

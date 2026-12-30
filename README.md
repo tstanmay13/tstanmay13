@@ -7,11 +7,11 @@
   </picture>
 </a>
 
-# Make yourself at home
+# Hi, I'm Tanmay 👋
 
-I'm Tanmay, an engineer in New York. I work at Standard Template Labs. Before that I built SDK generators at Fern, and worked on authentication at Amazon.
+Software engineer in New York at Standard Template Labs!
 
-That's my apartment, and it's also [my website](https://tanmay-singh.com). You can open most of the stuff in it, ask me to make you a drink, or pick me up and drop me somewhere else.
+Check out **[tanmay-singh.com](https://tanmay-singh.com)** to learn more about me.
 
 <table>
   <tr>

@@ -31,8 +31,6 @@ Check out **[tanmay-singh.com](https://tanmay-singh.com)** to learn more about m
   <img src="https://raw.githubusercontent.com/tstanmay13/tstanmay13/output/building-dusk.svg" alt="An apartment building with a window for every day of the last year, brighter on the days I did more on GitHub. I walk past and the lights come on.">
 </picture>
 
-Every window is a day, and it's brighter the more I did. Each column is a week. Gengar lives in my busiest day.
-
 <details>
 <summary><b>See everything</b>: every game, essay, project and place</summary>
 
